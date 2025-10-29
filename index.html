@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Edge Audio Visualiser</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <canvas id="visualiser"></canvas>
+      <div class="overlay">
+        <h1>Aurora Edge Visualiser</h1>
+        <p>
+          This visualiser responds live to your microphone. Allow microphone
+          access and click start to begin.
+        </p>
+        <button id="start-btn">Start Visualiser</button>
+        <div class="status" id="status"></div>
+      </div>
+    </main>
+    <script src="main.js" type="module"></script>
+  </body>
+</html>
